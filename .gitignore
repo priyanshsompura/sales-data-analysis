@@ -4,5 +4,5 @@ __pycache__/
 .vscode/
 /data/raw/*.csv
 /data/processed/*.csv
-/outputs/charts/*.png
-/outputs/reports/*.md
+# /outputs/charts/*.png
+# /outputs/reports/*.md
