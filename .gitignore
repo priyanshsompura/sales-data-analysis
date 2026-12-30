@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+/data/raw/*.csv
+/data/processed/*.csv
+/outputs/charts/*.png
+/outputs/reports/*.md
